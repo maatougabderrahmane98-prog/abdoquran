@@ -6,6 +6,8 @@ void main() {
 }
 
 class ProfileCard extends StatelessWidget {
+  const ProfileCard({super.key});
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
@@ -45,7 +47,7 @@ class ProfileCard extends StatelessWidget {
                   ),
                 ],
               ),
-              Container(
+              SizedBox(
                 height: 40,
                 child: Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -61,7 +63,7 @@ class ProfileCard extends StatelessWidget {
                   ],
                 ),
               ),
-              Container(
+              SizedBox(
                 height: 40,
                 child: Row(
                   crossAxisAlignment: CrossAxisAlignment.center,
@@ -80,22 +82,22 @@ class ProfileCard extends StatelessWidget {
               ),
               Container(height: 3,width:350 ,color: Colors.grey[350],),
               Row(
+                crossAxisAlignment: CrossAxisAlignment.center,
+                mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                    Icon(Icons.email, size: 20, color: Colors.grey[800]),
                   Text('amiralabelle@email.com'),
                  
                 ],
-                crossAxisAlignment: CrossAxisAlignment.center,
-                mainAxisAlignment: MainAxisAlignment.center,
               ),
               Row(
+                crossAxisAlignment: CrossAxisAlignment.center,
+                mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   Icon(Icons.phone, size: 20, color: Colors.grey[800]),
                   Text('+123 456 7890'),
                   
                 ],
-                crossAxisAlignment: CrossAxisAlignment.center,
-                mainAxisAlignment: MainAxisAlignment.center,
               ),
             ],
           ),

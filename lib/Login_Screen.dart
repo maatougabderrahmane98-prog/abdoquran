@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_application_1/Home_Screen.dart';
 class LoginScreen extends StatelessWidget {
   static const String name='Login';
+
+  const LoginScreen({super.key});
   //LoginScreen(super.name);
   @override
   Widget build(BuildContext context) {

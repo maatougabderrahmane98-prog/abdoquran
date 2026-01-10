@@ -1,6 +1,8 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 class CounterScreen extends StatefulWidget {
+  const CounterScreen({super.key});
+
   //static String? name;
   @override
   State<StatefulWidget> createState() => CounterScreenState();
